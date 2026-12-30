@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-compat",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Compatibility module for old v8 API based language bindings for node-tree-sitter",
   "type": "commonjs",
   "types": "./index.d.ts",
@@ -13,8 +13,8 @@
     "install": "node-gyp-build",
     "build": "node-gyp build",
     "rebuild": "node-gyp rebuild",
-    "prebuild": "prebuildify --napi=false --target 22.0.0 --target 24.0.0 --strip",
-    "prebuild:arm64": "prebuildify --napi=false --target 22.0.0 --target 24.0.0 --arch arm64 --strip",
+    "prebuild": "prebuildify --napi=false --target 22.0.0 --target 24.0.0 --target 26.0.0 --strip",
+    "prebuild:arm64": "prebuildify --napi=false --target 22.0.0 --target 24.0.0 --target 26.0.0 --arch arm64 --strip",
     "test": "vitest"
   },
   "repository": {

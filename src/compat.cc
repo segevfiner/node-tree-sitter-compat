@@ -32,7 +32,12 @@ static inline void *GetInternalFieldPointer(Napi::Value value) {
       V8LocalValueFromJsValue(value)
     );
     if (object->InternalFieldCount() == 1) {
+#if NODE_MAJOR_VERSION >= 26
+      // The overload without a type tag was removed from V8
+      return object->GetAlignedPointerFromInternalField(0, v8::kEmbedderDataTypeTagDefault);
+#else
       return object->GetAlignedPointerFromInternalField(0);
+#endif
     }
   }
   return nullptr;
