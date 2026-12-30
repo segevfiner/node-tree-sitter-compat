@@ -32,7 +32,7 @@
   "packageManager": "pnpm@11.22.0+sha512.1ff870c4c6133dfd88fb2afc46dd13d47f09c9794b438c6fdb47ca98caf3bc16381ee0be93a091b8e3824cf01f889f46d7d9e20910fb0be1ab0fb5baa80dd621",
   "dependencies": {
     "node-addon-api": "^8.9.2",
-    "node-gyp": "^13.0.1",
+    "node-gyp": "^13.2.0",
     "node-gyp-build": "^4.8.4"
   },
   "devDependencies": {
@@ -42,7 +42,7 @@
     "tree-sitter": "^0.21.1",
     "tree-sitter-c": "0.21.0",
     "tree-sitter-javascript": "0.20.4",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "files": [
     "binding.gyp",
